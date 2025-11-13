@@ -1,0 +1,5 @@
+{
+  "name": "Distributor Landline Management System",
+  "description": "An online system for distributors to add and track the status of landline installations. It includes features for administrators to manage commissions and payments.",
+  "requestFramePermissions": []
+}
